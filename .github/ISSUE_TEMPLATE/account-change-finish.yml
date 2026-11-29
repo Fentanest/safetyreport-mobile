@@ -1,0 +1,36 @@
+name: 안전신문고 계정 변경 마무리 문의
+description: 앱에서 받은 계정 변경 문의 코드로 확인을 요청합니다.
+title: "[계정 변경] 확인 요청"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        여기에 적는 내용은 누구나 볼 수 있어요.
+        아이디·전화번호·화면 사진·로그·DB 파일을 올리지 마세요.
+  - type: input
+    id: inquiry-code
+    attributes:
+      label: 문의 코드
+      description: 앱에서 받은 SR- 문의 코드를 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: device-model
+    attributes:
+      label: 기종
+      description: 직접 넣는 경우 기기 모델만 적어 주세요.
+    validations:
+      required: false
+  - type: input
+    id: app-version
+    attributes:
+      label: 앱 버전
+    validations:
+      required: false
+  - type: checkboxes
+    id: public-confirmation
+    attributes:
+      label: 공개 게시 확인
+      options:
+        - label: 이 문의가 공개된다는 점을 확인했어요.
+          required: true
